@@ -1,0 +1,73 @@
+Player,Team,Competition,Season,Role,Matches,Runs,Wickets,Batting average,Strike rate,Centuries,Fifties,Sixes,Fours,Highest score,Economy,Bowling average,Five wicket hauls,Catches,Run outs,Stumpings,Match awards,Tournament awards,Titles,Orange caps,Purple caps
+Demo Player 01,Demo Team 1,IPL,Demo season,Batter,12,217,0,18.08,164,1,1,14,10,73,,,0,7,2,0,3,0,0,0,0
+Demo Player 02,Demo Team 2,IPL,Demo season,Bowler,14,196,17,14.0,80,0,3,13,20,71,9.529864907646612,16.176486548217323,1,3,0,0,2,0,0,0,0
+Demo Player 03,Demo Team 3,IPL,Demo season,All-rounder,11,488,2,44.36,82,0,1,4,37,110,7.218715999742136,28.217291298986463,0,2,2,0,1,0,0,0,0
+Demo Player 04,Demo Team 1,IPL,Demo season,Wicketkeeper,5,364,0,72.8,101,0,3,15,40,80,,,0,9,3,4,0,0,0,0,0
+Demo Player 05,Demo Team 2,IPL,Demo season,Batter,6,178,0,29.67,164,1,2,13,34,93,,,0,4,0,0,2,0,0,0,0
+Demo Player 06,Demo Team 3,IPL,Demo season,Bowler,8,251,11,31.38,127,0,0,14,37,52,7.594986521666532,19.44335902864551,0,6,0,0,3,0,0,0,0
+Demo Player 07,Demo Team 1,IPL,Demo season,All-rounder,8,475,19,59.38,93,0,1,4,27,52,7.167412090172903,24.96599470737256,1,9,0,0,3,0,0,0,0
+Demo Player 08,Demo Team 2,IPL,Demo season,Wicketkeeper,10,186,0,18.6,123,1,3,17,40,65,,,0,2,3,4,2,0,0,0,0
+Demo Player 09,Demo Team 3,IPL,Demo season,Batter,7,176,0,25.14,108,0,2,12,21,65,,,0,12,0,0,0,0,0,0,0
+Demo Player 10,Demo Team 1,IPL,Demo season,Bowler,8,396,3,49.5,126,0,0,12,27,90,5.590536938217067,30.68349950421409,0,8,3,0,3,0,0,0,0
+Demo Player 11,Demo Team 2,IPL,Demo season,All-rounder,10,214,14,21.4,100,1,2,3,27,71,9.719518306186924,25.303440189396074,1,11,3,0,1,0,0,0,0
+Demo Player 12,Demo Team 3,IPL,Demo season,Wicketkeeper,9,346,0,38.44,112,0,0,2,18,85,,,0,4,3,1,1,0,0,0,0
+Demo Player 01,Demo Team 1,Test,Demo season,Batter,8,302,0,37.75,140,0,2,3,36,77,,,0,9,0,0,3,0,0,0,0
+Demo Player 02,Demo Team 2,Test,Demo season,Bowler,8,377,17,47.12,124,1,3,20,20,51,8.444035042454724,18.108482942552317,1,0,0,0,0,0,0,0,0
+Demo Player 03,Demo Team 3,Test,Demo season,All-rounder,11,353,6,32.09,128,0,2,8,29,67,9.670117117202839,28.78225068547964,0,8,3,0,0,0,0,0,0
+Demo Player 04,Demo Team 1,Test,Demo season,Wicketkeeper,8,353,0,44.12,156,1,1,4,36,72,,,0,5,0,5,2,0,0,0,0
+Demo Player 05,Demo Team 2,Test,Demo season,Batter,7,431,0,61.57,91,1,2,7,37,73,,,0,2,0,0,1,0,0,0,0
+Demo Player 06,Demo Team 3,Test,Demo season,Bowler,12,398,14,33.17,142,0,0,12,39,65,9.421433073559752,16.9375133430654,1,3,0,0,2,0,0,0,0
+Demo Player 07,Demo Team 1,Test,Demo season,All-rounder,10,223,6,22.3,168,1,2,9,43,108,5.733471233436262,33.05372382672044,0,5,1,0,3,0,0,0,0
+Demo Player 08,Demo Team 2,Test,Demo season,Wicketkeeper,11,390,0,35.45,144,0,3,16,13,103,,,0,12,1,3,3,0,0,0,0
+Demo Player 09,Demo Team 3,Test,Demo season,Batter,13,424,0,32.62,136,0,0,19,29,72,,,0,12,0,0,2,0,0,0,0
+Demo Player 10,Demo Team 1,Test,Demo season,Bowler,12,264,20,22.0,119,0,1,17,24,101,7.72150196636074,20.037003829271637,1,0,3,0,2,0,0,0,0
+Demo Player 11,Demo Team 2,Test,Demo season,All-rounder,9,289,20,32.11,156,1,3,12,19,58,6.296504201030149,15.651528960866818,1,10,3,0,3,0,0,0,0
+Demo Player 12,Demo Team 3,Test,Demo season,Wicketkeeper,11,396,0,36.0,164,1,2,15,34,81,,,0,6,3,1,1,0,0,0,0
+Demo Player 01,Demo Team 1,ODI,Demo season,Batter,8,210,0,26.25,94,1,0,13,29,99,,,0,2,2,0,1,0,0,0,0
+Demo Player 02,Demo Team 2,ODI,Demo season,Bowler,5,364,9,72.8,85,0,1,8,20,62,8.579146705889915,20.931751121131146,0,3,1,0,2,0,0,0,0
+Demo Player 03,Demo Team 3,ODI,Demo season,All-rounder,13,91,19,7.0,93,1,3,19,22,78,5.490665343685834,15.124188460632585,1,2,3,0,3,0,0,0,0
+Demo Player 04,Demo Team 1,ODI,Demo season,Wicketkeeper,9,319,0,35.44,125,1,3,18,11,95,,,0,4,0,1,3,0,0,0,0
+Demo Player 05,Demo Team 2,ODI,Demo season,Batter,10,433,0,43.3,93,1,3,13,14,103,,,0,2,2,0,0,0,0,0,0
+Demo Player 06,Demo Team 3,ODI,Demo season,Bowler,8,135,13,16.88,90,0,0,9,11,57,8.433012838856955,26.29581877824854,1,11,0,0,1,0,0,0,0
+Demo Player 07,Demo Team 1,ODI,Demo season,All-rounder,14,491,15,35.07,160,0,3,12,37,91,7.715466090680548,21.318590462223383,1,3,3,0,0,0,0,0,0
+Demo Player 08,Demo Team 2,ODI,Demo season,Wicketkeeper,14,252,0,18.0,87,1,1,11,17,109,,,0,7,1,5,2,0,0,0,0
+Demo Player 09,Demo Team 3,ODI,Demo season,Batter,5,181,0,36.2,109,0,3,15,31,102,,,0,6,2,0,2,0,0,0,0
+Demo Player 10,Demo Team 1,ODI,Demo season,Bowler,14,275,15,19.64,123,0,2,4,24,71,6.926738182698139,27.24797376460021,1,2,3,0,2,0,0,0,0
+Demo Player 11,Demo Team 2,ODI,Demo season,All-rounder,9,255,13,28.33,93,0,3,7,33,85,5.78011783196981,27.421073999580877,1,4,3,0,2,0,0,0,0
+Demo Player 12,Demo Team 3,ODI,Demo season,Wicketkeeper,9,271,0,30.11,125,1,3,4,21,89,,,0,6,1,2,2,0,0,0,0
+Demo Player 01,Demo Team 1,T20I,Demo season,Batter,14,259,0,18.5,98,1,2,12,35,52,,,0,8,2,0,0,0,0,0,0
+Demo Player 02,Demo Team 2,T20I,Demo season,Bowler,13,131,8,10.08,100,1,0,11,20,100,7.1913102726841345,20.652858773943528,0,11,1,0,1,0,0,0,0
+Demo Player 03,Demo Team 3,T20I,Demo season,All-rounder,8,220,20,27.5,95,0,1,17,29,79,5.662279424705371,24.67133408661788,1,7,3,0,3,0,0,0,0
+Demo Player 04,Demo Team 1,T20I,Demo season,Wicketkeeper,10,219,0,21.9,105,0,3,18,31,72,,,0,6,2,1,0,0,0,0,0
+Demo Player 05,Demo Team 2,T20I,Demo season,Batter,6,422,0,70.33,117,1,2,17,19,94,,,0,8,3,0,2,0,0,0,0
+Demo Player 06,Demo Team 3,T20I,Demo season,Bowler,7,212,13,30.29,132,0,1,3,38,57,7.655760880831766,19.91312237955605,1,3,0,0,3,0,0,0,0
+Demo Player 07,Demo Team 1,T20I,Demo season,All-rounder,13,331,9,25.46,156,0,1,6,24,74,9.301817287832026,33.19298345690933,0,8,2,0,1,0,0,0,0
+Demo Player 08,Demo Team 2,T20I,Demo season,Wicketkeeper,7,186,0,26.57,150,0,1,10,12,84,,,0,8,3,0,3,0,0,0,0
+Demo Player 09,Demo Team 3,T20I,Demo season,Batter,14,346,0,24.71,103,0,3,11,11,81,,,0,6,2,0,3,0,0,0,0
+Demo Player 10,Demo Team 1,T20I,Demo season,Bowler,6,119,17,19.83,146,1,3,19,10,104,7.5217880447412,23.30007685726782,1,2,0,0,2,0,0,0,0
+Demo Player 11,Demo Team 2,T20I,Demo season,All-rounder,6,350,19,58.33,115,1,1,11,36,67,8.998076897679951,29.93423497582852,1,8,0,0,0,0,0,0,0
+Demo Player 12,Demo Team 3,T20I,Demo season,Wicketkeeper,9,412,0,45.78,126,1,2,4,17,102,,,0,0,0,1,0,0,0,0,0
+Demo Player 01,Demo Team 1,T20 World Cup,Demo season,Batter,14,156,0,11.14,97,0,1,19,32,64,,,0,6,0,0,1,0,0,0,0
+Demo Player 02,Demo Team 2,T20 World Cup,Demo season,Bowler,9,314,18,34.89,138,1,1,10,10,68,7.161988495124168,30.275404070867157,1,3,1,0,0,0,0,0,0
+Demo Player 03,Demo Team 3,T20 World Cup,Demo season,All-rounder,14,261,11,18.64,117,0,3,13,36,72,6.6262678071897625,26.324912950787517,0,8,0,0,2,0,0,0,0
+Demo Player 04,Demo Team 1,T20 World Cup,Demo season,Wicketkeeper,14,366,0,26.14,120,0,0,12,25,109,,,0,8,1,0,0,0,0,0,0
+Demo Player 05,Demo Team 2,T20 World Cup,Demo season,Batter,6,392,0,65.33,102,1,2,10,12,77,,,0,3,2,0,2,0,0,0,0
+Demo Player 06,Demo Team 3,T20 World Cup,Demo season,Bowler,10,106,20,10.6,120,1,1,9,14,102,5.469722809969506,24.581833108295122,1,12,1,0,1,0,0,0,0
+Demo Player 07,Demo Team 1,T20 World Cup,Demo season,All-rounder,12,353,12,29.42,170,1,1,6,20,83,7.357910823718268,23.953012970949306,0,2,0,0,1,0,0,0,0
+Demo Player 08,Demo Team 2,T20 World Cup,Demo season,Wicketkeeper,11,189,0,17.18,102,1,0,12,40,109,,,0,10,3,4,0,0,0,0,0
+Demo Player 09,Demo Team 3,T20 World Cup,Demo season,Batter,11,415,0,37.73,130,0,1,20,21,91,,,0,9,1,0,0,0,0,0,0
+Demo Player 10,Demo Team 1,T20 World Cup,Demo season,Bowler,13,439,5,33.77,121,0,0,9,40,96,9.259073119042396,29.82935665394093,0,2,1,0,0,0,0,0,0
+Demo Player 11,Demo Team 2,T20 World Cup,Demo season,All-rounder,12,391,17,32.58,151,0,1,17,19,107,6.376191247871688,25.981699614897146,1,3,2,0,2,0,0,0,0
+Demo Player 12,Demo Team 3,T20 World Cup,Demo season,Wicketkeeper,6,281,0,46.83,100,1,0,15,12,78,,,0,8,1,1,3,0,0,0,0
+Demo Player 01,Demo Team 1,ODI World Cup,Demo season,Batter,13,173,0,13.31,166,0,0,2,17,96,,,0,8,1,0,3,0,0,0,0
+Demo Player 02,Demo Team 2,ODI World Cup,Demo season,Bowler,9,365,6,40.56,91,1,0,18,21,100,6.476876589248612,30.879613930499037,0,6,0,0,2,0,0,0,0
+Demo Player 03,Demo Team 3,ODI World Cup,Demo season,All-rounder,5,157,3,31.4,90,0,2,13,26,69,8.605916252658023,17.377490239846146,0,10,1,0,3,0,0,0,0
+Demo Player 04,Demo Team 1,ODI World Cup,Demo season,Wicketkeeper,14,488,0,34.86,92,1,3,13,27,108,,,0,5,0,0,2,0,0,0,0
+Demo Player 05,Demo Team 2,ODI World Cup,Demo season,Batter,9,197,0,21.89,169,1,2,17,40,71,,,0,0,0,0,0,0,0,0,0
+Demo Player 06,Demo Team 3,ODI World Cup,Demo season,Bowler,11,83,5,7.55,109,1,3,19,35,106,8.481078101890748,28.090148923790537,0,11,0,0,0,0,0,0,0
+Demo Player 07,Demo Team 1,ODI World Cup,Demo season,All-rounder,7,391,14,55.86,101,1,2,19,29,96,6.180675180518634,15.047620218026694,1,3,2,0,3,0,0,0,0
+Demo Player 08,Demo Team 2,ODI World Cup,Demo season,Wicketkeeper,11,367,0,33.36,120,0,1,4,36,58,,,0,1,2,3,0,0,0,0,0
+Demo Player 09,Demo Team 3,ODI World Cup,Demo season,Batter,10,316,0,31.6,115,1,0,11,31,71,,,0,0,0,0,2,0,0,0,0
+Demo Player 10,Demo Team 1,ODI World Cup,Demo season,Bowler,11,200,8,18.18,104,0,3,6,23,109,8.904987600380718,34.64652523145116,0,9,0,0,1,0,0,0,0
+Demo Player 11,Demo Team 2,ODI World Cup,Demo season,All-rounder,9,135,1,15.0,167,0,0,13,44,104,5.4394651713871065,19.207172121438774,0,6,0,0,0,0,0,0,0
+Demo Player 12,Demo Team 3,ODI World Cup,Demo season,Wicketkeeper,6,464,0,77.33,151,1,3,7,18,90,,,0,2,3,2,3,0,0,0,0
